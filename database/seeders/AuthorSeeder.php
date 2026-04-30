@@ -12,7 +12,7 @@ class AuthorSeeder extends Seeder
      */
     public function run()
     {
-    \App\Models\Author::create(['name' => 'Andrea Hirata', 'email' => 'andrea@example.com']);
+    \App\Models\Author::create(['name' => 'Nabila Alya Chalisa', 'email' => 'nabila@example.com']);
     \App\Models\Author::create(['name' => 'Tere Liye', 'email' => 'tere@example.com']);
     }
 }
